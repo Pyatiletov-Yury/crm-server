@@ -1,0 +1,94 @@
+{
+  "posts": [
+    {
+      "name": "Юлия",
+      "phone": 86663339977,
+      "email": "yuliya@gmail.com",
+      "product": "course-js",
+      "status": "new",
+      "date": "2025-12-04T13:31:55.963Z",
+      "id": 1
+    },
+    {
+      "name": "Алексей",
+      "phone": 89824329621,
+      "email": "alexey@gmail.com",
+      "product": "course-wordpress",
+      "status": "inwork",
+      "date": "2025-12-04T13:22:43.520Z",
+      "id": 2
+    },
+    {
+      "name": "Алёна",
+      "phone": 89224452387,
+      "email": "alena@gmail.com",
+      "product": "course-vue",
+      "status": "inwork",
+      "date": "2025-12-04T13:22:35.400Z",
+      "id": 3
+    },
+    {
+      "name": "Юлия",
+      "phone": 86663339977,
+      "email": "yuliya@gmail.com",
+      "product": "course-js",
+      "status": "complete",
+      "date": "2025-12-04T13:22:30.880Z",
+      "id": 4
+    },
+    {
+      "name": "Алёна",
+      "phone": 89224452387,
+      "email": "alena@gmail.com",
+      "product": "course-vue",
+      "status": "new",
+      "date": "2025-12-04T17:01:07.225Z",
+      "id": 5
+    },
+    {
+      "name": "Иван",
+      "phone": 82220005511,
+      "email": "ivan@gmail.com",
+      "product": "course-vue",
+      "status": "complete",
+      "date": "2025-12-04T13:31:51.116Z",
+      "id": 6
+    },
+    {
+      "name": "Иван",
+      "phone": 82220005511,
+      "email": "ivan@gmail.com",
+      "product": "course-vue",
+      "status": "inwork",
+      "date": "2025-12-04T13:31:46.811Z",
+      "id": 7
+    },
+    {
+      "name": "Юлия",
+      "phone": 86663339977,
+      "email": "yuliya@gmail.com",
+      "product": "course-js",
+      "status": "new",
+      "date": "2025-12-04T13:36:02.159Z",
+      "id": 8
+    },
+    {
+      "name": "Алёна",
+      "phone": 89224452387,
+      "email": "alena@gmail.com",
+      "product": "course-html",
+      "status": "new",
+      "date": "2025-12-04T13:36:02.350Z",
+      "id": 9
+    },
+    {
+      "name": "Юрий",
+      "phone": 89997778899,
+      "email": "yury@gmail.com",
+      "product": "course-php",
+      "status": "new",
+      "date": "2025-12-05T15:44:26.133Z",
+      "id": 10
+    }
+  ]
+}
